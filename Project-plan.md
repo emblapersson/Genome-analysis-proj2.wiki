@@ -16,19 +16,19 @@ The RNA was first isolated, purified and quantified. After that validation of th
 
 
 # **Timeframe**
-| Analysis and Softwares | Running time | Deadline |
-| ---------------------- | ------------ | -------- |
-| Trimming (FASTQCx2 and Trimmomatic)  | 15x2 + 5 = 35min  | 7/4 |
-| Assembly (FLYE)  | 2h  | 7/4|
-| DNA mapping - indexing followed by mapping (BWA) | 1 + 10 = 11 min | 11/4 |
-| Polishing (PILON) | 5min | 12/4 |
-| QUAST/MUMMERPLOT | 2min | 12/4 | 
-| Annotation (PROKKA) | 10 min | 16/4 |
-| RNA mapping (FASTQC and BWA) | 15 + 15 = 30min | 18/4 |
-| Count (featureCounts or HTSeq) | 30min or 5min | 23/4 |
-| Differential expression (DESeq2 in R) | 40min | 25/4 |
-| Synteny comparison (BLASTn) | 1 min | 2/5 |
-| Wiki | - | 13/5 |
+| Analysis and Softwares | Running time | Preptime | Deadline |
+| ---------------------- | ------------ | -------- |-------- |
+| Trimming (FASTQCx2 and Trimmomatic)  | 15x2 + 5 = 35min | 5min | 7/4 |
+| Assembly (FLYE)  | 2h | 5min | 7/4|
+| DNA mapping - indexing followed by mapping (BWA) | 1 + 10 = 11 min | 5min | 11/4 |
+| Polishing (PILON) | 5min | 5min| 12/4 |
+| QUAST/MUMMERPLOT | 2min | 5min | 12/4 | 
+| Annotation (PROKKA) | 10 min | 5min | 16/4 |
+| RNA mapping (FASTQC and BWA) | 15 + 15 = 30min | 5min | 18/4 |
+| Count (featureCounts or HTSeq) | 30min or 5min | 5min | 23/4 |
+| Differential expression (DESeq2 in R) | 2min | 1h | 25/4 |
+| Synteny comparison (BLASTn) | 1 min | 5min | 2/5 |
+| Wiki | - | - | 13/5 |
 
 
 # **Project Organization**
