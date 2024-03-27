@@ -14,6 +14,8 @@ The RNA was first isolated, purified and quantified. After that validation of th
 
 <img width="894" alt="Skärmavbild 2024-03-27 kl  16 05 23" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/702e57d8-0d9d-42bd-b282-0bf7b8b4f015">
 
+All the parts of the project and their input data
+
 
 # **Timeframe**
 | Analysis and Softwares | Running time | Preptime | Deadline |
