@@ -30,6 +30,8 @@ The RNA was first isolated, purified and quantified. After that validation of th
 | Synteny comparison (BLASTn) | 1 min | 5min | 2/5 |
 | Wiki | - | - | 13/5 |
 
+One bottleneck is the assembly which has a long running time which means that it might be queued for a longer time than other steps as well as taking longer to run. Another bottleneck is the differential expression which can take a long time if there are problems with writing the code.
+
 
 # **Project Organization**
 
