@@ -12,9 +12,24 @@ The RNA was first isolated, purified and quantified. After that validation of th
 
 # **Workflow for the project**
 
-<img width="648" alt="Skärmavbild 2024-03-27 kl  14 51 56" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/6284b304-53be-4401-a2c0-00105a1794d7">
+<img width="894" alt="Skärmavbild 2024-03-27 kl  16 05 23" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/702e57d8-0d9d-42bd-b282-0bf7b8b4f015">
+
 
 # **Timeframe**
+| Analysis and Softwares | Running time | Deadline |
+| ---------------------- | ------------ | -------- |
+| Trimming (FASTQCx2 and Trimmomatic)  | 15x2 + 5 = 35min  | 7/4 |
+| Assembly (FLYE)  | 2h  | 7/4|
+| DNA mapping - indexing followed by mapping (BWA) | 1 + 10 = 11 min | 11/4 |
+| Polishing (PILON) | 5min | 12/4 |
+| QUAST/MUMMERPLOT | 2min | 12/4 | 
+| Annotation (PROKKA) | 10 min | 16/4 |
+| RNA mapping (FASTQC and BWA) | 15 + 15 = 30min | 18/4 |
+| Count (featureCounts or HTSeq) | 30min or 5min | 23/4 |
+| Differential expression (DESeq2 in R) | 40min | 25/4 |
+| Synteny comparison (BLASTn) | 1 min | 2/5 |
+| Wiki | - | 13/5 |
+
 
 # **Project Organization**
 
