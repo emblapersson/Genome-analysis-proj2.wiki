@@ -32,7 +32,7 @@ All the parts of the project and their input data
 | Synteny comparison (BLASTn) | 1 min | 5min | 2/5 |
 | Wiki | - | - | 13/5 |
 
-One bottleneck is the assembly which has a long running time which means that it might be queued for a longer time than other steps as well as taking longer to run. Another bottleneck is the differential expression which can take a long time if there are problems with writing the code.
+One bottleneck is the assembly which has a long running time which means that it might be queued for a longer time than other steps as well as taking longer to run. Another bottleneck is the differential expression which can take a long time if there are problems with writing the code. The polishing with PILON and the steps before it are additionally large bottlenecks if there are any problems with running since they are required for the later steps of the analysis. However most of these steps have a relatively short running time, the longest being the assembly of 2h and the second longest being the 2 FASTQC runs. 
 
 
 # **Project Organization**
