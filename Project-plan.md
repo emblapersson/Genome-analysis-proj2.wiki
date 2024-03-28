@@ -6,7 +6,7 @@ The aim of the project is to investigate the mechanism for overproduction of the
 
 # **The samples**
 
-The data comes from of *S. rimosus* ATCC 10970 (R7) which was the wild type sample and *S. rimosus* HP126 which was the derivative sample. The DNA samples from these strains were acquired using NucleoSpin Microbial DNA kit. From these long reads were acquired using NanoPore sequencing and short reads were acquired using Illumina sequencing. For the long reads the library preparations were performed with the SQK-LSK109 sequencing kit with barcode extension EXP-NBD104 without shearing of the DNA beforehand. The long reads were then generated from these on a GridION platform using an R9.41 flowcell. GUPPY v4.0.1 with high accuracy base calling model was used for base calling and demultiplexing the long reads data. The short reads library preparations were performed using the TruSeq DNA PCR-free high-throughput library prep kit without shearing of the DNA beforehand. The short reads were then generated with a 2x300-nucleotide run.
+The data comes from of *S. rimosus* ATCC 10970 (R7) which was the wild type sample and *S. rimosus* HP126 which was the derivative sample.  The DNA samples from the strains were acquired using NucleoSpin Microbial DNA kit. From these long reads were acquired using NanoPore sequencing and short reads were acquired using Illumina sequencing. For the long reads the library preparations were performed with the SQK-LSK109 sequencing kit with barcode extension EXP-NBD104 without shearing of the DNA beforehand. The long reads were then generated from these on a GridION platform using an R9.41 flowcell. GUPPY v4.0.1 with high accuracy base calling model was used for base calling and demultiplexing the long reads data. The short reads library preparations were performed using the TruSeq DNA PCR-free high-throughput library prep kit without shearing of the DNA beforehand. The short reads were then generated with a 2x300-nucleotide run.
 
 The RNA was first isolated, purified and quantified. After that validation of the quality of the RNA was performed. The rRNA was then removed from the sample and the remaining mRNA was converted into a cDNA library. The cDNA library was after quality control and quantification, sequenced using Illumina NextSeq 500 with a 75-base read length.
 
@@ -14,7 +14,7 @@ The RNA was first isolated, purified and quantified. After that validation of th
 
 <img width="894" alt="Skärmavbild 2024-03-27 kl  16 05 23" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/702e57d8-0d9d-42bd-b282-0bf7b8b4f015">
 
-All the parts of the project and their input data
+All the parts of the project and their input data. Only the data from the *S. rimosus* HP126 will be used to perform these steps.
 
 
 # **Timeframe**
