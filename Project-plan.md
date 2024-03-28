@@ -10,11 +10,11 @@ The data comes from of *S. rimosus* ATCC 10970 (R7) which was the wild type samp
 
 The RNA was first isolated, purified and quantified. After that validation of the quality of the RNA was performed. The rRNA was then removed from the sample and the remaining mRNA was converted into a cDNA library. The cDNA library was after quality control and quantification, sequenced using Illumina NextSeq 500 with a 75-base read length.
 
-| Data | tool |
-| ---- | ---- |
-| Long-read DNA-seq | NanoPore |
-| Short-read DNA-seq | Illumina |
-| RNA-seq | Illumina |
+| Data | sample | tool |
+| ---- | ------ | ---- |
+| Long-read DNA-seq | *S. rimosus* HP126 | NanoPore |
+| Short-read DNA-seq | *S. rimosus* HP126 | Illumina |
+| RNA-seq | *S. rimosus* HP126 | Illumina |
 
 # **Workflow for the project**
 
