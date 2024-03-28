@@ -38,12 +38,9 @@ All the parts of the project and their input data. Only the data from the *S. ri
 | Synteny comparison (BLASTn) | 1 min | 5min | 2/5 |
 | Wiki | - | - | 13/5 |
 
-One bottleneck is the assembly which has a long running time which means that it might be queued for a longer time than other steps as well as taking longer to run. Another bottleneck is the differential expression which can take a long time if there are problems with writing the code. The polishing with PILON and the steps before it are additionally large bottlenecks if there are any problems with running since they are required for the later steps of the analysis. However most of these steps have a relatively short running time, the longest being the assembly of 2h and the second longest being the 2 FASTQC runs. 
+One bottleneck is the assembly which has a long running time which means that it might be queued for a longer time than other steps as well as taking longer to run. Another bottleneck is the differential expression which can take a long time if there are problems with writing the code. The polishing with PILON and the steps before it are additionally large bottlenecks if there are any problems with running since they are required for the later steps of the analysis. However most of these steps have a relatively short running time, the longest being the assembly of 2h and the second longest being the 2 FASTQC runs. Files that will take too much space will be saved in the shared UPPMAX folder and large files will not be included in github.
 
 
 # **Project Organization**
 The data files from all the analyses will be named with informative names and will be kept in folders which will be divided after the type of data and file.
-
-|
-|-
 
