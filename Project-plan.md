@@ -28,7 +28,7 @@ All the parts of the project and their input data. Only the data from the *S. ri
 | ---------------------- | ------------ | -------- |-------- |
 | Trimming (FASTQCx2 and Trimmomatic)  | 15x2+5 = 35min | 5min | 7/4 |
 | Assembly (FLYE)  | 2h | 5min | 7/4|
-| DNA mapping - indexing followed by mapping (BWA) | 1 + 10 = 11 min | 5min | 11/4 |
+| DNA mapping - indexing followed by mapping (BWA) | 1+10 = 11 min | 5min | 11/4 |
 | Polishing (PILON) | 5min | 5min| 12/4 |
 | QUAST/MUMMERPLOT | 2min | 5min | 12/4 | 
 | Annotation (PROKKA) | 10 min | 5min | 16/4 |
