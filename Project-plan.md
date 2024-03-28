@@ -10,6 +10,12 @@ The data comes from of *S. rimosus* ATCC 10970 (R7) which was the wild type samp
 
 The RNA was first isolated, purified and quantified. After that validation of the quality of the RNA was performed. The rRNA was then removed from the sample and the remaining mRNA was converted into a cDNA library. The cDNA library was after quality control and quantification, sequenced using Illumina NextSeq 500 with a 75-base read length.
 
+| Data | tool |
+| ---- | ---- |
+| Long-read DNA-seq | NanoPore |
+| Short-read DNA-seq | Illumina |
+| RNA-seq | Illumina |
+
 # **Workflow for the project**
 
 <img width="894" alt="Skärmavbild 2024-03-27 kl  16 05 23" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/702e57d8-0d9d-42bd-b282-0bf7b8b4f015">
@@ -36,4 +42,5 @@ One bottleneck is the assembly which has a long running time which means that it
 
 
 # **Project Organization**
+The data files from all the analyses will be named with informative names and will be kept in folders which will be divided after the type of data and file.
 
