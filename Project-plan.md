@@ -44,3 +44,19 @@ One bottleneck is the assembly which has a long running time which means that it
 # **Project Organization**
 The data files from all the analyses will be named with informative names and will be kept in folders which will be divided after the type of data and file.
 
+- data
+  - metadata
+    - sample_information.csv
+  - raw_data
+    - bh
+    - bhj
+    - bhj
+  - trimmed_data
+    - jcd
+- code
+  - fastqc_trimmomatic
+    - fastqc_001
+    - fastqc_002
+    - trimmomatic
+  - flye
+  - 
