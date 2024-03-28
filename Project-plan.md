@@ -48,15 +48,21 @@ The data files from all the analyses will be named with informative names and wi
   - metadata
     - sample_information.csv
   - raw_data
-    - bh
-    - bhj
-    - bhj
+    - illumina_dna.fastq
+    - illumina_rna.fastq
+    - nanopore_dna.fastq
   - trimmed_data
-    - jcd
+    - illumina_dna.fastq
 - code
   - fastqc_trimmomatic
-    - fastqc_001
-    - fastqc_002
+    - fastqc_dna_001
+    - fastqc_dna_002
     - trimmomatic
   - flye
-  - 
+  - dna_mapping
+  - pilon
+  - quast/mummerplot
+  - rna_mapping
+    - bwa
+    - fastqc_rna
+  - featurecounts/htseq
