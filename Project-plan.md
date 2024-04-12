@@ -33,7 +33,7 @@ All the parts of the project and their input data. Only the data from the *S. ri
 | QUAST/MUMMERPLOT | 2min | 5min | 12/4 | 
 | Annotation (PROKKA) | 10 min | 5min | 16/4 |
 | RNA mapping (FASTQC and BWA) | 15+15 = 30min | 5min | 18/4 |
-| Count (featureCounts or HTSeq) | 30min or 5min | 5min | 23/4 |
+| Count (featureCounts or HTSeq) | 5min or 30min * 6 | 5min | 23/4 |
 | Differential expression (DESeq2 in R) | 2min | 1h | 25/4 |
 | Synteny comparison (BLASTn) | 1 min | 5min | 2/5 |
 | Wiki | - | - | 13/5 |
