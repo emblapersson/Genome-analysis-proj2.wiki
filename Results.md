@@ -21,7 +21,45 @@ Per sequence GC-content of raw Illumina backward strand read before trimming of 
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
 ## After trimming
+### Forward paired
+<img width="1094" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
+Per base sequence quality of trimmed forward paired sequence
 
+<img width="902" alt="Skärmavbild 2024-05-06 kl  14 54 45" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/545a8065-7c9e-4d69-b140-0f1030794a21">
+Per sequence GC-content of trimmed forward paired sequence
+
+<img width="910" alt="Skärmavbild 2024-05-06 kl  14 55 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ff9408cc-ef6d-4ad0-a87f-c982e61e444a">
+Sequence length distribution of trimmed forward paired sequence
+
+### Forward unpaired
+<img width="1072" alt="Skärmavbild 2024-05-06 kl  14 56 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ce381f8b-900c-4849-99e0-6cea20af558a">
+Per base sequence quality of trimmed forward unpaired sequence
+
+<img width="874" alt="Skärmavbild 2024-05-06 kl  14 57 05" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/d5e3e535-9375-494f-857e-ccfdfecd9f3f">
+Per sequence GC-content of trimmed forward unpaired sequence
+
+<img width="923" alt="Skärmavbild 2024-05-06 kl  14 57 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/03026ca6-d6c5-46a4-bbf0-dca99e6eb7d1">
+Sequence length distribution of trimmed forward unpaired sequence
+
+### Reverse paired
+<img width="1067" alt="Skärmavbild 2024-05-06 kl  14 58 46" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/2dd7f823-c4a9-4db9-9927-753b4e19fda1">
+Per base sequence quality of trimmed reverse paired sequence
+
+<img width="918" alt="Skärmavbild 2024-05-06 kl  14 59 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f35744d9-0c2c-4cd9-a42f-d8b51e5cdd9d">
+Per sequence GC-content of trimmed reverse paired sequence
+
+<img width="910" alt="Skärmavbild 2024-05-06 kl  15 00 14" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f750624f-bc00-47a4-8bf7-358dcb88e013">
+Sequence length distribution of trimmed reverse paired sequence 
+
+### Reverse unpaired
+<img width="1074" alt="Skärmavbild 2024-05-06 kl  15 14 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4b17be6e-2bc1-4d7f-96d7-279a4c07d6d0">
+Per base sequence quality of trimmed reverse unpaired sequence
+
+<img width="908" alt="Skärmavbild 2024-05-06 kl  15 14 55" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/1a05031d-dfd6-4446-942b-833c722c9c0d">
+Per sequence GC-content of trimmed reverse unpaired sequence
+
+<img width="941" alt="Skärmavbild 2024-05-06 kl  15 15 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/be2780c4-5a7d-47e0-9d9d-4e6945a5d810">
+Sequence length distribution of trimmed reverse unpaired sequence
 
 # **Mummerplot**
 
