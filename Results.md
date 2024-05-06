@@ -61,7 +61,12 @@ Per sequence GC-content of trimmed reverse unpaired sequence
 <img width="941" alt="Skärmavbild 2024-05-06 kl  15 15 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/be2780c4-5a7d-47e0-9d9d-4e6945a5d810">
 Sequence length distribution of trimmed reverse unpaired sequence
 
-# **Mummerplot**
+# **Assembly evaluation**
+## QUAST
+
+## MUMMERPLOT
+<img width="998" alt="Skärmavbild 2024-05-06 kl  16 04 39" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/dd016b70-f22d-4d5f-9ecb-c973a6cf02b9">
+Sequence similarity between the reference genome and the assembled genome after polishing
 
 # **Differential expression**
 
