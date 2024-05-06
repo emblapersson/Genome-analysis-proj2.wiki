@@ -1,5 +1,6 @@
 # **Trimming**
 Trimming (FASTQCx2 and Trimmomatic)
+The trimming was done based on the results from the fastqc of the raw Illumina reads. 290 (?) was selected based on the sequence length distribution and 
 
 # **Assembly**
 (FLYE)
