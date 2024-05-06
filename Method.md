@@ -25,4 +25,6 @@ HTSeq
 DESeq2 in R
 
 # **Synteny comparison**
-(BLASTn)
+(BLASTn & Artemis)
+
+For Artemis the fasta of the reference genome and the fasta of the assembled genome after polishing and the output of the output file from blast was put into ACT to visualize the synteny comparison.
