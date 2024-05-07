@@ -85,10 +85,7 @@ PCA-plot of the filtered values
 Volcano plot of the filtered values
 
 ![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/e268f059-002d-43fe-a4ba-1e563141d271)
-
-
-![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/7c9f2332-fb24-424e-bddc-c9a1306b5f87)
-Heat map of the top 20 most significant genes based on log2 fold change (ändra till nya bilden!)
+Heat map of the top 20 most significant genes based on log2 fold change.
 
 OxyS is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline. (https://www.uniprot.org/uniprotkb/L8EUQ6/entry)
 rhtB controls the outflow of homoserine and homoserine lactone. (https://www.uniprot.org/uniprotkb/P0AG34/entry)
