@@ -97,6 +97,8 @@ Indels per 100 kbp = 55.97
 
 Sequence similarity between the reference genome and the assembled genome after polishing
 
+# **FASTQC of RNA reads**
+
 # **Differential expression**
 ![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
 
