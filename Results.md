@@ -63,6 +63,8 @@ Sequence length distribution of trimmed reverse unpaired sequence
 
 # **Assembly evaluation**
 ## QUAST
+<img width="665" alt="Skärmavbild 2024-05-07 kl  16 25 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/6cf82655-d357-4a3b-887e-ba227b631978">
+Nx plot of the assembly
 
 ## MUMMERPLOT
 <img width="800" alt="Skärmavbild 2024-05-06 kl  16 04 39" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/dd016b70-f22d-4d5f-9ecb-c973a6cf02b9">
