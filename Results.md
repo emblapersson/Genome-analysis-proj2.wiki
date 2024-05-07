@@ -1,72 +1,71 @@
 # **FASTQC**
 ## Before trimming
 ### Forward strand
-1137
 <img width="800" alt="Skärmavbild 2024-05-06 kl  13 55 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3b82d2ce-8d7e-4e46-97ca-92373e1f0d32">
 Per base sequence quality of raw Illumina forward strand read before trimming of the sequence
 
-<img width="880" alt="Skärmavbild 2024-05-06 kl  14 36 01" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/15c16a70-45f1-429d-8910-1559f041e5f3">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 36 01" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/15c16a70-45f1-429d-8910-1559f041e5f3">
 Per sequence GC-content of raw Illumina forward strand read before trimming of the sequence
 
-<img width="917" alt="Skärmavbild 2024-05-06 kl  14 36 40" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4eb8e108-836d-48d2-98c5-fdae49d96bb4">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 36 40" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4eb8e108-836d-48d2-98c5-fdae49d96bb4">
 Sequence length distribution of raw Illumina forward strand read before trimming of the sequence
 
 ### Backward strand
-<img width="1107" alt="Skärmavbild 2024-05-06 kl  13 56 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/a6f90290-09cc-4397-9dae-6bad71325c80">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  13 56 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/a6f90290-09cc-4397-9dae-6bad71325c80">
 Per base sequence quality of raw Illumina backward strand read before trimming of the sequence
 
-<img width="909" alt="Skärmavbild 2024-05-06 kl  14 41 49" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/64439995-fdee-4d6a-a11b-73048daef493">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 41 49" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/64439995-fdee-4d6a-a11b-73048daef493">
 Per sequence GC-content of raw Illumina backward strand read before trimming of the sequence
 
-<img width="874" alt="Skärmavbild 2024-05-06 kl  14 42 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ca0fdbe1-02fb-4f94-bc81-10637f5d697c">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 42 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ca0fdbe1-02fb-4f94-bc81-10637f5d697c">
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
 ## After trimming
 ### Forward paired
-<img width="1094" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
 Per base sequence quality of trimmed forward paired sequence
 
-<img width="902" alt="Skärmavbild 2024-05-06 kl  14 54 45" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/545a8065-7c9e-4d69-b140-0f1030794a21">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 54 45" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/545a8065-7c9e-4d69-b140-0f1030794a21">
 Per sequence GC-content of trimmed forward paired sequence
 
-<img width="910" alt="Skärmavbild 2024-05-06 kl  14 55 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ff9408cc-ef6d-4ad0-a87f-c982e61e444a">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 55 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ff9408cc-ef6d-4ad0-a87f-c982e61e444a">
 Sequence length distribution of trimmed forward paired sequence
 
 ### Forward unpaired
-<img width="1072" alt="Skärmavbild 2024-05-06 kl  14 56 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ce381f8b-900c-4849-99e0-6cea20af558a">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 56 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ce381f8b-900c-4849-99e0-6cea20af558a">
 Per base sequence quality of trimmed forward unpaired sequence
 
-<img width="874" alt="Skärmavbild 2024-05-06 kl  14 57 05" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/d5e3e535-9375-494f-857e-ccfdfecd9f3f">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 57 05" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/d5e3e535-9375-494f-857e-ccfdfecd9f3f">
 Per sequence GC-content of trimmed forward unpaired sequence
 
-<img width="923" alt="Skärmavbild 2024-05-06 kl  14 57 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/03026ca6-d6c5-46a4-bbf0-dca99e6eb7d1">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 57 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/03026ca6-d6c5-46a4-bbf0-dca99e6eb7d1">
 Sequence length distribution of trimmed forward unpaired sequence
 
 ### Reverse paired
-<img width="1067" alt="Skärmavbild 2024-05-06 kl  14 58 46" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/2dd7f823-c4a9-4db9-9927-753b4e19fda1">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 58 46" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/2dd7f823-c4a9-4db9-9927-753b4e19fda1">
 Per base sequence quality of trimmed reverse paired sequence
 
-<img width="918" alt="Skärmavbild 2024-05-06 kl  14 59 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f35744d9-0c2c-4cd9-a42f-d8b51e5cdd9d">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  14 59 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f35744d9-0c2c-4cd9-a42f-d8b51e5cdd9d">
 Per sequence GC-content of trimmed reverse paired sequence
 
-<img width="910" alt="Skärmavbild 2024-05-06 kl  15 00 14" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f750624f-bc00-47a4-8bf7-358dcb88e013">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  15 00 14" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f750624f-bc00-47a4-8bf7-358dcb88e013">
 Sequence length distribution of trimmed reverse paired sequence 
 
 ### Reverse unpaired
-<img width="1074" alt="Skärmavbild 2024-05-06 kl  15 14 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4b17be6e-2bc1-4d7f-96d7-279a4c07d6d0">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  15 14 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4b17be6e-2bc1-4d7f-96d7-279a4c07d6d0">
 Per base sequence quality of trimmed reverse unpaired sequence
 
-<img width="908" alt="Skärmavbild 2024-05-06 kl  15 14 55" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/1a05031d-dfd6-4446-942b-833c722c9c0d">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  15 14 55" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/1a05031d-dfd6-4446-942b-833c722c9c0d">
 Per sequence GC-content of trimmed reverse unpaired sequence
 
-<img width="941" alt="Skärmavbild 2024-05-06 kl  15 15 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/be2780c4-5a7d-47e0-9d9d-4e6945a5d810">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  15 15 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/be2780c4-5a7d-47e0-9d9d-4e6945a5d810">
 Sequence length distribution of trimmed reverse unpaired sequence
 
 # **Assembly evaluation**
 ## QUAST
 
 ## MUMMERPLOT
-<img width="998" alt="Skärmavbild 2024-05-06 kl  16 04 39" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/dd016b70-f22d-4d5f-9ecb-c973a6cf02b9">
+<img width="800" alt="Skärmavbild 2024-05-06 kl  16 04 39" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/dd016b70-f22d-4d5f-9ecb-c973a6cf02b9">
 Sequence similarity between the reference genome and the assembled genome after polishing
 
 # **Differential expression**
