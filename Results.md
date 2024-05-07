@@ -84,10 +84,17 @@ PCA-plot of the filtered values
 ![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
 Volcano plot of the filtered values
 
+![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/e268f059-002d-43fe-a4ba-1e563141d271)
+
+
 ![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/7c9f2332-fb24-424e-bddc-c9a1306b5f87)
 Heat map of the top 20 most significant genes based on log2 fold change (ändra till nya bilden!)
 
-OxyS is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline. (uniprot?)
+OxyS is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline. (https://www.uniprot.org/uniprotkb/L8EUQ6/entry)
+rhtB controls the outflow of homoserine and homoserine lactone. (https://www.uniprot.org/uniprotkb/P0AG34/entry)
+rutD_3 is involved in pyrimidine catabolism and may also facilitate the hydrolysis of carbamate. (https://hamap.expasy.org/rule/MF_00832)
+sfnG "Involved in the dimethyl sulfide degradation pathway. Catalyzes the oxidation of dimethylsulfone (DMSO2) to yield methanesulfinate" (https://www.uniprot.org/uniprotkb/Q65YW9/entry)
+btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics aminoglycoside in the biosynthetic pathway of butirosin. (https://www.uniprot.org/uniprotkb/Q2L4H3/entry) 
 
 ![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
 Heatmap of the 21st to 40 most significant genes based on log2 fold change (ändra till nya bilden!)
