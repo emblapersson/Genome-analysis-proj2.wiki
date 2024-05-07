@@ -93,11 +93,8 @@ rutD_3 is involved in pyrimidine catabolism and may also facilitate the hydrolys
 sfnG "Involved in the dimethyl sulfide degradation pathway. Catalyzes the oxidation of dimethylsulfone (DMSO2) to yield methanesulfinate" (https://www.uniprot.org/uniprotkb/Q65YW9/entry)
 btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics aminoglycoside in the biosynthetic pathway of butirosin. (https://www.uniprot.org/uniprotkb/Q2L4H3/entry) 
 
-![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
-Heatmap of the 21st to 40 most significant genes based on log2 fold change (ändra till nya bilden!)
-
 ![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/bedcddbf-914f-486d-ac3e-04d38bb2788b)
-
+Heatmap of the 21st to 40 most significant genes based on log2 fold change.
 
 Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." (https://www.uniprot.org/uniprotkb/Q56148/entry)
 pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
