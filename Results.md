@@ -96,6 +96,9 @@ btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics amino
 ![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
 Heatmap of the 21st to 40 most significant genes based on log2 fold change (ändra till nya bilden!)
 
+Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." (https://www.uniprot.org/uniprotkb/Q56148/entry)
+pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
+
 
 # **Synteny comparison**
 ![act_results](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f3fa3e3f-96f9-4c44-bc1a-9e1872cfbbd6)
