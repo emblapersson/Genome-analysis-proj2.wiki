@@ -70,6 +70,16 @@ Sequence similarity between the reference genome and the assembled genome after 
 
 # **Differential expression**
 
+![deseq2_ma_plot_resLFC](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ad6b9cad-b13b-4340-91a0-cacb8f7a371c)
+![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
+![deseq2_pca_plot_filtered](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac097d61-431b-426d-bce1-df40a1782328)
+![deseq2_PCA_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/33353afc-523c-4135-88d4-fa0d94dfff22)
+![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
+
+![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/7c9f2332-fb24-424e-bddc-c9a1306b5f87)
+![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
+
+
 
 # **Synteny comparison**
 ![act_results](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f3fa3e3f-96f9-4c44-bc1a-9e1872cfbbd6)
