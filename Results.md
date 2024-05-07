@@ -1,7 +1,8 @@
 # **FASTQC**
 ## Before trimming
 ### Forward strand
-<img width="1137" alt="Skärmavbild 2024-05-06 kl  13 55 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3b82d2ce-8d7e-4e46-97ca-92373e1f0d32">
+1137
+<img width="800" alt="Skärmavbild 2024-05-06 kl  13 55 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3b82d2ce-8d7e-4e46-97ca-92373e1f0d32">
 Per base sequence quality of raw Illumina forward strand read before trimming of the sequence
 
 <img width="880" alt="Skärmavbild 2024-05-06 kl  14 36 01" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/15c16a70-45f1-429d-8910-1559f041e5f3">
