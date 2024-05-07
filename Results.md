@@ -69,16 +69,28 @@ Sequence length distribution of trimmed reverse unpaired sequence
 Sequence similarity between the reference genome and the assembled genome after polishing
 
 # **Differential expression**
+![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
+MA-plot of all the filtered values
 
 ![deseq2_ma_plot_resLFC](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ad6b9cad-b13b-4340-91a0-cacb8f7a371c)
-![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
-![deseq2_pca_plot_filtered](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac097d61-431b-426d-bce1-df40a1782328)
+MA-plot of the filtered values after LFC shrinkage; removing noise from low count genes
+
 ![deseq2_PCA_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/33353afc-523c-4135-88d4-fa0d94dfff22)
+PCA-plot of all the values
+
+![deseq2_pca_plot_filtered](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac097d61-431b-426d-bce1-df40a1782328)
+PCA-plot of the filtered values
+
 ![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
+Volcano plot of the filtered values
 
 ![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/7c9f2332-fb24-424e-bddc-c9a1306b5f87)
-![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
+Heat map of the top 20 most significant genes based on log2 fold change (ändra till nya bilden!)
 
+OxyS is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline. (uniprot?)
+
+![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
+Heatmap of the 21st to 40 most significant genes based on log2 fold change (ändra till nya bilden!)
 
 
 # **Synteny comparison**
