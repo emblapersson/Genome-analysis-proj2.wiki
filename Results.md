@@ -96,8 +96,20 @@ btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics amino
 ![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/51da94a9-6d4c-486b-a3e0-2eca7696ca9f)
 Heatmap of the 21st to 40 most significant genes based on log2 fold change (ändra till nya bilden!)
 
+![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/bedcddbf-914f-486d-ac3e-04d38bb2788b)
+
+
 Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." (https://www.uniprot.org/uniprotkb/Q56148/entry)
 pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
+sbnH_1 "Catalyzes the decarboxylation of citryl-L-2,3-diaminopropionic acid to citryl-diaminoethane, the second step in staphyloferrin B biosynthesis." (https://www.uniprot.org/uniprotkb/Q2G1M6/entry)
+yybR_2 "Uncharacterized HTH-type transcriptional regulator YybR" (https://www.uniprot.org/uniprotkb/P37486/entry)
+sbnA_3 "Catalyzes the synthesis of N-((2S)-2-amino-2-carboxyethyl)-L-glutamate (ACEGA) from O-phospho-L-serine and L-glutamate. Involved in the biosynthesis of L-2,3-diaminopropionic acid (L-Dap), a precursor of staphyloferrin B and antibiotics." (https://www.uniprot.org/uniprotkb/A6QDA0/entry)
+Putative short-chain type dehydrogenase/reductase Rv0148 (https://www.uniprot.org/uniprotkb/P96825/entry)
+cdhR_6 "Induces the transcription of the PA5384-PA5388 operon in response to carnitine. This operon is involved in the degradation of L-carnitine, and allows P.aeruginosa to grow on L-carnitine as the sole source of carbon and nitrogen." (https://www.uniprot.org/uniprotkb/Q9HTH5/entry)
+ramC_2 "Required for aerial hyphae formation (PubMed:[12169618](https://www.uniprot.org/citations/12169618), PubMed:[12100547](https://www.uniprot.org/citations/12100547), PubMed:[12453210](https://www.uniprot.org/citations/12453210)).
+Probably involved in processing the precursor of SapB to its mature form (Probable)" (https://www.uniprot.org/uniprotkb/O88037/entry)
+drrA_7 "Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Responsible for energy coupling to the transport system. Binds ATP or GTP." (https://www.uniprot.org/uniprotkb/P32010/entry)
+snpA "Milk hydrolyzing." (https://www.uniprot.org/uniprotkb/P43163/entry)
 
 
 # **Synteny comparison**
