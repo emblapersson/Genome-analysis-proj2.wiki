@@ -114,6 +114,63 @@ PROKKA
 
 # **RNA mapping**
 ## FASTQC
+### HP126 sample C
+<img width="1146" alt="Skärmavbild 2024-05-08 kl  13 56 29" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac679318-fa00-45f0-abf3-9bf1c8e6b3c6">
+
+Per base sequence quality of HP126 sample C forward raw Illumina read
+
+<img width="1137" alt="Skärmavbild 2024-05-08 kl  13 59 08" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/93d0a5c2-4b7e-4107-9acb-379118d54f87">
+
+Per base sequence quality of HP126 sample C backward raw Illumina read
+
+### HP126 sample B
+
+<img width="1142" alt="Skärmavbild 2024-05-08 kl  14 00 48" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/5fe020f0-ba4e-4c9e-811f-9aa015bf21fb">
+
+Per base sequence quality of HP126 sample B forward raw Illumina read
+
+<img width="1145" alt="Skärmavbild 2024-05-08 kl  14 01 22" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/76d82f80-7465-4a30-a908-10551a4d24c8">
+
+Per base sequence quality of HP126 sample B backward raw Illumina read
+
+### HP126 sample A
+
+<img width="1140" alt="Skärmavbild 2024-05-08 kl  14 02 12" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4bf0de74-5ec1-46eb-966c-537d6822eb6a">
+Per base sequence quality of HP126 sample A forward raw Illumina read
+
+<img width="1136" alt="Skärmavbild 2024-05-08 kl  14 02 47" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/75f4331b-1838-477a-987c-2b46732f8676">
+
+Per base sequence quality of HP126 sample A backward raw Illumina read
+
+### R7 sample C
+
+<img width="1134" alt="Skärmavbild 2024-05-08 kl  14 03 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/d9c2ee5f-cc38-4002-818e-7f8af9791f2e">
+
+Per base sequence quality of R7 sample C forward raw Illumina read
+
+<img width="1133" alt="Skärmavbild 2024-05-08 kl  14 04 14" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/0c81c0ab-8176-4446-9317-6a6e21314c08">
+
+Per base sequence quality of R7 sample C backward raw Illumina read
+
+### R7 sample B
+
+<img width="1138" alt="Skärmavbild 2024-05-08 kl  14 04 50" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3dd4a8aa-a86a-4574-a937-b792f3fdf0b8">
+
+Per base sequence quality of R7 sample B forward raw Illumina read
+
+<img width="1138" alt="Skärmavbild 2024-05-08 kl  14 05 22" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/89192b8c-d3f6-46b9-800b-324dc43d8cb8">
+
+Per base sequence quality of R7 sample B backward raw Illumina read
+
+### R7 sample A
+
+<img width="1141" alt="Skärmavbild 2024-05-08 kl  14 05 54" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/5b1c4924-d693-486a-b2de-fcde557ee074">
+
+Per base sequence quality of R7 sample A forward raw Illumina read
+
+<img width="1139" alt="Skärmavbild 2024-05-08 kl  14 06 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f9469a9e-a874-4a91-9312-ccc3303dffb1">
+
+Per base sequence quality of R7 sample A backward raw Illumina read
 
 ## BWA
 
