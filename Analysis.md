@@ -1,6 +1,10 @@
-# **FASTQC**
-## Before trimming
-### Forward strand
+The code for all the analyses can be found in the code section.
+
+# **Trimming**
+Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done based on the results from the FASTQC of the raw Illumina reads. minlen of 292 was selected based on the sequence length distribution. FASTQC was additionally used after trimming to evaluate the trimming.
+
+## **FASTQC**
+### Before trimming - Forward strand
 <img width="800" alt="Skärmavbild 2024-05-06 kl  13 55 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3b82d2ce-8d7e-4e46-97ca-92373e1f0d32">
 
 Per base sequence quality of raw Illumina forward strand read before trimming of the sequence
@@ -13,7 +17,7 @@ Per sequence GC-content of raw Illumina forward strand read before trimming of t
 
 Sequence length distribution of raw Illumina forward strand read before trimming of the sequence
 
-### Backward strand
+### Before trimming - Backward strand
 <img width="800" alt="Skärmavbild 2024-05-06 kl  13 56 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/a6f90290-09cc-4397-9dae-6bad71325c80">
 
 Per base sequence quality of raw Illumina backward strand read before trimming of the sequence
@@ -25,8 +29,7 @@ Per sequence GC-content of raw Illumina backward strand read before trimming of 
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 42 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ca0fdbe1-02fb-4f94-bc81-10637f5d697c">
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
-## After trimming
-### Forward paired
+### After trimming - Forward paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
 
 Per base sequence quality of trimmed forward paired sequence
@@ -39,7 +42,7 @@ Per sequence GC-content of trimmed forward paired sequence
 
 Sequence length distribution of trimmed forward paired sequence
 
-### Forward unpaired
+### After trimming - Forward unpaired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 56 33" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ce381f8b-900c-4849-99e0-6cea20af558a">
 
 Per base sequence quality of trimmed forward unpaired sequence
@@ -52,7 +55,7 @@ Per sequence GC-content of trimmed forward unpaired sequence
 
 Sequence length distribution of trimmed forward unpaired sequence
 
-### Reverse paired
+### After trimming - Reverse paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 58 46" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/2dd7f823-c4a9-4db9-9927-753b4e19fda1">
 
 Per base sequence quality of trimmed reverse paired sequence
@@ -64,7 +67,7 @@ Per sequence GC-content of trimmed reverse paired sequence
 
 Sequence length distribution of trimmed reverse paired sequence 
 
-### Reverse unpaired
+### After trimming - Reverse unpaired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  15 14 27" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/4b17be6e-2bc1-4d7f-96d7-279a4c07d6d0">
 
 Per base sequence quality of trimmed reverse unpaired sequence
@@ -76,6 +79,15 @@ Per sequence GC-content of trimmed reverse unpaired sequence
 <img width="800" alt="Skärmavbild 2024-05-06 kl  15 15 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/be2780c4-5a7d-47e0-9d9d-4e6945a5d810">
 
 Sequence length distribution of trimmed reverse unpaired sequence
+
+# **Assembly**
+Assembly was performed with FLYE
+
+# **DNA mapping**
+indexing followed by mapping (BWA)
+
+# **Polishing**
+(PILON)
 
 # **Assembly evaluation**
 ## QUAST
@@ -97,9 +109,20 @@ Indels per 100 kbp = 55.97
 
 Sequence similarity between the reference genome and the assembled genome after polishing
 
-# **FASTQC of RNA reads**
+# **Annotation**
+PROKKA
+
+# **RNA mapping**
+## FASTQC
+
+## BWA
+
+# **Count** 
+HTSeq
 
 # **Differential expression**
+Differential expression analysis was performed in R with the DESeq2 package.
+
 ![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
 
 MA-plot of all the filtered values
@@ -148,6 +171,11 @@ snpA "Milk hydrolyzing." (https://www.uniprot.org/uniprotkb/P43163/entry)
 
 
 # **Synteny comparison**
+## BLASTn
+
+## Artemis
+For Artemis the fasta of the reference genome and the fasta of the assembled genome after polishing and the output of the output file from blast was put into ACT to visualize the synteny comparison.
+
 ![act_results](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f3fa3e3f-96f9-4c44-bc1a-9e1872cfbbd6)
 
 The resulting ACT visualization of the synteny comparison
