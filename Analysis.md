@@ -1,10 +1,10 @@
 The code for all the analyses can be found in the code section.
 
 # **Trimming**
-Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done based on the results from the FASTQC of the raw Illumina reads. minlen of 292 was selected based on the sequence length distribution. FASTQC was additionally used after trimming to evaluate the trimming.
+Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done based on the results from the FASTQC of the raw Illumina reads. minlen of 292 was selected based on the sequence length distribution. FASTQC was used again after trimming to evaluate the trimming.
 
 ## **FASTQC**
-### Before trimming - Forward strand
+### Before trimming
 <img width="800" alt="Skärmavbild 2024-05-06 kl  13 55 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/3b82d2ce-8d7e-4e46-97ca-92373e1f0d32">
 
 Per base sequence quality of raw Illumina forward strand read before trimming of the sequence
@@ -17,7 +17,6 @@ Per sequence GC-content of raw Illumina forward strand read before trimming of t
 
 Sequence length distribution of raw Illumina forward strand read before trimming of the sequence
 
-### Before trimming - Backward strand
 <img width="800" alt="Skärmavbild 2024-05-06 kl  13 56 28" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/a6f90290-09cc-4397-9dae-6bad71325c80">
 
 Per base sequence quality of raw Illumina backward strand read before trimming of the sequence
@@ -27,7 +26,10 @@ Per base sequence quality of raw Illumina backward strand read before trimming o
 Per sequence GC-content of raw Illumina backward strand read before trimming of the sequence
 
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 42 20" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ca0fdbe1-02fb-4f94-bc81-10637f5d697c">
+
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
+
+From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 was chosen for the minlen of the trimmomatic script. 
 
 ### After trimming - Forward paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
