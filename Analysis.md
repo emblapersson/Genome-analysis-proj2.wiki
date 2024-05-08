@@ -180,7 +180,7 @@ HTSeq
 # **Differential expression**
 Differential expression analysis was performed in R with the DESeq2 package.
 
-![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
+<img width="800" alt="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581">
 
 MA-plot of all the filtered values
 
