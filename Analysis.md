@@ -29,7 +29,7 @@ Per sequence GC-content of raw Illumina backward strand read before trimming of 
 
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
-From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 was chosen for the minlen of the trimmomatic script. 
+From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 was chosen for the minlen of the trimmomatic script. The window size of the sliding window was set to 4 and the required quality was set to 20. The required quality of leading and trailing was both set to 25. These parameters were based on what were deemed appropriate quality scores in order to improve the quality of the reads. The settings of the illuminaclip was chosen based on the documentation and the fasta file was chosen based on the library prep of the article.
 
 ### After trimming - Forward paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
