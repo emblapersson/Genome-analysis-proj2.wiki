@@ -97,17 +97,17 @@ The assembly was evaluated after the polishing. This was done with QUAST and MUM
 The evaluation in QUAST was done of the polished genome assembly with a reference genome.
 
 Some of the results from QUAST were:
-| N50 = 6991969 |
-| L50 = 1 |
-| Number of contigs = 4 |
-| Largest contig = 6991969 |
-| Total length = 8765128 |
-| Misassembled contigs length = 548933 |
-| Local misassemblies = 1 |
-| Genome fraction = 90.933% |
-| Duplication ratio = 1.002 |
-| Mismatches per 100 kbp = 1.37 |
-| Indels per 100 kbp = 55.97 |
+| N50 | 6991969 |
+| L50 | 1 |
+| Number of contigs | 4 |
+| Largest contig | 6991969 |
+| Total length | 8765128 |
+| Misassembled contigs length | 548933 |
+| Local misassemblies | 1 |
+| Genome fraction | 90.933% |
+| Duplication ratio | 1.002 |
+| Mismatches per 100 kbp | 1.37 |
+| Indels per 100 kbp | 55.97 |
 
 
 ## MUMMERPLOT
