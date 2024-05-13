@@ -82,7 +82,7 @@ Per sequence GC-content of trimmed reverse unpaired sequence
 
 Sequence length distribution of trimmed reverse unpaired sequence
 
-From these graphs we can see that the sequence quality has increased for both forward and backward strand, both paired and unpaired. The unpaired forward had a better per base sequence quality than the paired one. Backward has still some parts of the sequence which is of poorer quality but none are in the red zone unlike before trimming. The GC-content also improved compared to the theoretical distribution and Trimmomatic has removed all shorter sequences from the reads.
+From these graphs, we can see that the sequence quality has increased for both forward and backward strand, both paired and unpaired. The unpaired forward had a better per base sequence quality than the paired one. Backward has still some parts of the sequence which is of poorer quality but none are in the red zone unlike before trimming. The GC-content also improved compared to the theoretical distribution and Trimmomatic has removed all shorter sequences from the reads.
 
 # **Assembly**
 The genome assembly was then performed with FLYE directly from the Nanopore raw DNA reads. Since the reads were Nanopore raw reads the nano-raw setting was used.
@@ -91,19 +91,23 @@ The genome assembly was then performed with FLYE directly from the Nanopore raw 
 After the genome assembly had been generated mapping of the DNA short reads and polishing with the short reads were performed. This was done in the same script to save time. Firstly indexing of the assembly fasta was performed with BWA, which then was followed by mapping of each of the trimmed DNA Illumina short reads to the assembly fasta. After this had been performed the output file was converted from a SAM file to a BAM file and sorted and indexed. Lastly the mapped DNA BAM file was used to polish the genome assembly with PILON.
 
 # **Assembly evaluation**
+The assembly was evaluated after the polishing. This was done with QUAST and MUMMERPLOT. 
 
 ## QUAST
-N50 = 6991969
-L50 = 1
-Number of contigs = 4
-Largest contig = 6991969
-Total length = 8765128
-Misassembled contigs length = 548933
-Local misassemblies = 1
-Genome fraction = 90.933%
-Duplication ratio = 1.002
-Mismatches per 100 kbp = 1.37
-Indels per 100 kbp = 55.97
+The evaluation in QUAST was done of the polished genome assembly with a reference genome.
+
+Some of the results from QUAST were:
+| N50 = 6991969 |
+| L50 = 1 |
+| Number of contigs = 4 |
+| Largest contig = 6991969 |
+| Total length = 8765128 |
+| Misassembled contigs length = 548933 |
+| Local misassemblies = 1 |
+| Genome fraction = 90.933% |
+| Duplication ratio = 1.002 |
+| Mismatches per 100 kbp = 1.37 |
+| Indels per 100 kbp = 55.97 |
 
 
 ## MUMMERPLOT
