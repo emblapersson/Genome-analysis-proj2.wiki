@@ -1,7 +1,7 @@
 The code for all the analyses can be found in the code section.
 
 # **Trimming**
-Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done based on the results from the FASTQC of the raw Illumina reads. minlen of 292 was selected based on the sequence length distribution. FASTQC was used again after trimming to evaluate the trimming.
+Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done based on the results from the FASTQC of the raw Illumina reads. FASTQC was used again after trimming to evaluate the trimming.
 
 ## **FASTQC**
 ### Before trimming
@@ -29,7 +29,7 @@ Per sequence GC-content of raw Illumina backward strand read before trimming of 
 
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
-From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 was chosen for the minlen of the trimmomatic script. The window size of the sliding window was set to 4 and the required quality was set to 20. The required quality of leading and trailing was both set to 25. These parameters were based on what were deemed appropriate quality scores in order to improve the quality of the reads. The settings of the illuminaclip was chosen based on the documentation and the fasta file was chosen based on the library prep of the article.
+From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 then was chosen for the minlen of the trimmomatic script. The window size of the sliding window was set to 4 and the required quality was set to 20. The required quality of leading and trailing was both set to 25. These parameters were based on what were deemed appropriate quality scores in order to improve the quality of the reads. The settings of the illuminaclip was chosen based on the documentation and the fasta file was chosen based on the library prep of the article.
 
 ### After trimming - Forward paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
@@ -82,16 +82,16 @@ Per sequence GC-content of trimmed reverse unpaired sequence
 
 Sequence length distribution of trimmed reverse unpaired sequence
 
+From these graphs we can see that the sequence quality has increased for both forward and backward strand, both paired and unpaired. The unpaired forward had a better per base sequence quality than the paired one. Backward has still some parts of the sequence which is of poorer quality but none are in the red zone unlike before trimming. The GC-content also improved compared to the theoretical distribution and Trimmomatic has removed all shorter sequences from the reads.
+
 # **Assembly**
-Assembly was performed with FLYE
+The genome assembly was then performed with FLYE directly from the Nanopore raw DNA reads. Since the reads were Nanopore raw reads the nano-raw setting was used.
 
-# **DNA mapping**
-indexing followed by mapping (BWA)
-
-# **Polishing**
-(PILON)
+# **DNA mapping & Polishing**
+After the genome assembly had been generated mapping of the DNA short reads and polishing with the short reads were performed. This was done in the same script to save time. Firstly indexing of the assembly fasta was performed with BWA, which then was followed by mapping of each of the trimmed DNA Illumina short reads to the assembly fasta. After this had been performed the output file was converted from a SAM file to a BAM file and sorted and indexed. Lastly the mapped DNA BAM file was used to polish the genome assembly with PILON.
 
 # **Assembly evaluation**
+
 ## QUAST
 N50 = 6991969
 L50 = 1
