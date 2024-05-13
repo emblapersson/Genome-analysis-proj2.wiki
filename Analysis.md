@@ -97,6 +97,8 @@ The assembly was evaluated after the polishing. This was done with QUAST and MUM
 The evaluation in QUAST was done of the polished genome assembly with a reference genome.
 
 Some of the results from QUAST were:
+| Measure | Result |
+| ------- | ------ |
 | N50 | 6991969 |
 | L50 | 1 |
 | Number of contigs | 4 |
