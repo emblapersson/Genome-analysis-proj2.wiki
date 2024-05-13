@@ -123,10 +123,12 @@ Sequence similarity between the reference genome and the assembled genome after 
 This shows that the assembly is pretty good since most of the genome is contained in 1 contig and except for 2 small sections at the end the assembly plots well against the reference which indicates that the assembly is good since they align well and no large misassemblies have occurred.
 
 # **Annotation**
-PROKKA
+Annotation of the genome assembly was performed with PROKKA. After the annotation, the sequence at the end of the gff file was removed for it to be possible to be used in HTSeq.
 
 # **RNA mapping**
 ## FASTQC
+FASTQC was performed on all 6 samples, consisting of 2 RNA Illumina reads each, in order to evaluate the quality of the reads.
+
 ### HP126 sample C
 <img width="800" alt="Skärmavbild 2024-05-08 kl  13 56 29" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac679318-fa00-45f0-abf3-9bf1c8e6b3c6">
 
@@ -186,12 +188,13 @@ Per base sequence quality of R7 sample A forward raw Illumina read
 Per base sequence quality of R7 sample A backward raw Illumina read
 
 ## BWA
+BWA was then used to map the RNA reads to the genome assembly. First by indexing the assembly and then mapping each sample to the indexed assembly. After that, all the files for the mapped samples were converted from SAM files to BAM files and sorted and indexed.  
 
 # **Count** 
-HTSeq
+Read counting was then performed on the mapped reads for each sample with HTSeq, and the gff file with the sequence removed from the end was used for the features. Options indicating the reads file was a bam file, the feature type of the reads was CDS, the feature ID was ID, the mapped reads were sorted by position and the reads were from strand-specific assay, were used.
 
 # **Differential expression**
-Differential expression analysis was performed in R with the DESeq2 package.
+Differential expression analysis was performed in R with the DESeq2 package. 
 
 ![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
 
