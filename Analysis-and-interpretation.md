@@ -1,4 +1,4 @@
-All the analysis were performed in linux batch scripts unless otherwise stated. The code for all the analyses can be found in the code section.
+All the analysis were performed in linux batch scripts unless otherwise stated. The code for all the analyses can be found in the code section. All the data used is from Beganovic, S., et al.  
 
 # **Trimming**
 Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done in Trimmomatic based on the results from the FASTQC of the raw Illumina reads. FASTQC was used again after trimming to evaluate the trimming.
@@ -216,7 +216,7 @@ PCA-plot of all the values
 
 PCA-plot of the filtered values
 
-The PCA-plots show that there is a lot of variance between the 2 strains while there is a much smaller variance between the samples within the strains. This indicates that there should be genes that can be identified to contribute to the overproduction of antibiotics in HP126 compared to the wild type R7. After filtering the variance between the strains increased while the variance between the samples within the strains decreased, which means that there should be clearer results of genes that vary.
+The PCA-plots show that there is a lot of variance between the 2 strains while there is a much smaller variance between the samples within the strains. This indicates that there should be genes that can be identified to contribute to the overproduction of oxytetracycline in HP126 compared to the wild type R7. After filtering the variance between the strains increased while the variance between the samples within the strains decreased, which means that there should be clearer results of genes that vary.
 
 ![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
 
@@ -228,11 +228,12 @@ In the volcano plot we can see that there are a lot of genes that have a signifi
 
 Heat map of the top 20 most significant genes based on log2 fold change.
 
-OxyS is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline. (https://www.uniprot.org/uniprotkb/L8EUQ6/entry)
-rhtB controls the outflow of homoserine and homoserine lactone. (https://www.uniprot.org/uniprotkb/P0AG34/entry)
-rutD_3 is involved in pyrimidine catabolism and may also facilitate the hydrolysis of carbamate. (https://hamap.expasy.org/rule/MF_00832)
-sfnG "Involved in the dimethyl sulfide degradation pathway. Catalyzes the oxidation of dimethylsulfone (DMSO2) to yield methanesulfinate" (https://www.uniprot.org/uniprotkb/Q65YW9/entry)
-btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics aminoglycoside in the biosynthetic pathway of butirosin. (https://www.uniprot.org/uniprotkb/Q2L4H3/entry) 
+The heatmap shows which genes are more highly up- or downregulated in which strain and sample. The gene that has the largest difference between the 2 strains is OxyS. OxyS, [L8EUQ6](https://www.uniprot.org/uniprotkb/L8EUQ6/entry), is involved in the biosynthesis of the antibiotics oxytetracycline and tetracycline which would make it more reasonable to be much more highly expressed in HP126 than in R7, but it is more highly expressed in R7. According to Beganovic, S. is OxyS involved in the last step of the biosynthesis of producing oxytetracycline, where pretetramide is converted to oxytetracycline. This could either indicate something is wrong with the results of the analysis or that when overproducing oxytetracycline another path is used in the biosynthesis which results in OxyS not needing to be as expressed.
+rhtB, [P0AG34](https://www.uniprot.org/uniprotkb/P0AG34/entry), controls the outflow of homoserine and homoserine lactone. rhtB is not part of the biosynthesis of oxytetracycline according to Bagenovic, S. which could indicate that these products are deprioritized when overproducing oxytetracycline since they e.g. take too many resources that aren't needed when the cell instead is focusing on producing more oxytetracycline.
+rutD_3, [MF_00832](https://hamap.expasy.org/rule/MF_00832), is involved in pyrimidine catabolism and may additionally facilitate the hydrolysis of carbamate. This gene is more highly expressed in HP126 than in R7, but it is not involved in the biosynthesis of oxytetracycline according to Beganovic, S., this could mean that it instead is involved in the process of producing another product that is involved in the biosynthesis of oxytetracycline.
+sfnG, [Q65YW9](https://www.uniprot.org/uniprotkb/Q65YW9/entry), is involved in the pathway of the degradation of dimethyl sulfide and it catalyzes the oxidation of dimethylsulfone in order to produce methanesulfinate. Since this gene is more highly expressed in R7 than in HP126 this indicates that these molecules are not necessary in the overproduction of oxytetracycline in HP126.
+btrK, [Q2L4H3](https://www.uniprot.org/uniprotkb/Q2L4H3/entry), catalyses 1 step of the biosynthesis of a side chain in the antibiotics aminoglycoside in the biosynthetic pathway of butirosin. Since this is more highly expressed in R7 than in HP126 means that btrK probably don't have the same importance in producing oxytetracycline as in producing aminoglycoside.
+A lot of the genes in the heatmap are hypothetical proteins which could mean that there are unknown proteins that are important in producing oxytetracycline, but they could also be regulatory gene products that have a major role in regulating the production of oxytetracycline. That some are more highly expressed in HP126 could indicate that they are upregulating the production and the ones that are more highly expressed in R7 could instead be downregulation the production.
 
 ![deseq2_heatmap21_40](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/bedcddbf-914f-486d-ac3e-04d38bb2788b)
 
@@ -266,4 +267,4 @@ The resulting ACT visualization of the synteny comparison
 
 The resulting ACT visualization of the synteny comparison after selecting the major blocks of sequence comparison
 
-The ACT visualizations of the alignment shows that the genomes of HP126 and R7 have quite a few differences but is largely conserved between them (red parts). It shows that the genome of the HP126 strain has some major inversions and translocations compared to the R7 strain which can be the explanation of the overproduction of antibiotics in HP126 compared to R7. It also has some smaller inversions and translocations that might affect the gene expression but probably not to the same degree as the major ones and might not be a factor in the overproduction of antibiotics.
+The ACT visualizations of the alignment show that the genomes of HP126 and R7 have quite a few differences but are largely conserved between them (red parts). It shows that the genome of the HP126 strain has some major inversions and translocations compared to the R7 strain which can be the explanation of the overproduction of oxytetracycline in HP126 compared to R7. It also has some smaller inversions and translocations that might affect the gene expression but probably not to the same degree as the major ones and might not be a factor in the overproduction of oxytetracycline.
