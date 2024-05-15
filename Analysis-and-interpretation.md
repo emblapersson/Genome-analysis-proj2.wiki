@@ -1,4 +1,4 @@
-All the analysis were performed in linux batch scripts unless otherwise stated. The code for all the analyses can be found in the code section. All the data used is from Beganovic, S., et al.  
+All the analyses were performed in Linux batch scripts unless otherwise stated. The code for all the analyses can be found in the code section. All the data used is from Beganovic, S., et al.  
 
 # **Trimming**
 Trimming consisted of first evaluating the raw Illumina DNA reads with FASTQC. The trimming was then done in Trimmomatic based on the results from the FASTQC of the raw Illumina reads. FASTQC was used again after trimming to evaluate the trimming.
@@ -240,17 +240,16 @@ A lot of the genes in the heatmap are hypothetical proteins which could mean tha
 Heatmap of the 21st to 40 most significant genes based on log2 fold change.
 
 The most highly expressed in HP126 here is a hypothetical protein as well which could mean the same thing as previously stated that this is an unknown protein or a regulatory gene.
-Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." [Q56148](https://www.uniprot.org/uniprotkb/Q56148/entry)
-pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
-sbnH_1 "Catalyzes the decarboxylation of citryl-L-2,3-diaminopropionic acid to citryl-diaminoethane, the second step in staphyloferrin B biosynthesis." (https://www.uniprot.org/uniprotkb/Q2G1M6/entry)
-yybR_2 "Uncharacterized HTH-type transcriptional regulator YybR" (https://www.uniprot.org/uniprotkb/P37486/entry)
-sbnA_3 "Catalyzes the synthesis of N-((2S)-2-amino-2-carboxyethyl)-L-glutamate (ACEGA) from O-phospho-L-serine and L-glutamate. Involved in the biosynthesis of L-2,3-diaminopropionic acid (L-Dap), a precursor of staphyloferrin B and antibiotics." (https://www.uniprot.org/uniprotkb/A6QDA0/entry)
-Putative short-chain type dehydrogenase/reductase Rv0148 (https://www.uniprot.org/uniprotkb/P96825/entry)
-cdhR_6 "Induces the transcription of the PA5384-PA5388 operon in response to carnitine. This operon is involved in the degradation of L-carnitine, and allows P.aeruginosa to grow on L-carnitine as the sole source of carbon and nitrogen." (https://www.uniprot.org/uniprotkb/Q9HTH5/entry)
-ramC_2 "Required for aerial hyphae formation (PubMed:[12169618](https://www.uniprot.org/citations/12169618), PubMed:[12100547](https://www.uniprot.org/citations/12100547), PubMed:[12453210](https://www.uniprot.org/citations/12453210)).
-Probably involved in processing the precursor of SapB to its mature form (Probable)" (https://www.uniprot.org/uniprotkb/O88037/entry)
-drrA_7 "Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Responsible for energy coupling to the transport system. Binds ATP or GTP." (https://www.uniprot.org/uniprotkb/P32010/entry)
-snpA "Milk hydrolyzing." (https://www.uniprot.org/uniprotkb/P43163/entry)
+Chloramphenicol 3-O phosphotransferase, [Q56148](https://www.uniprot.org/uniprotkb/Q56148/entry), inactivates chloramphenicol, this could mean that it has a similar negative effect on oxytetracycline since it is more highly expressed in R7 than in HP126. 
+pflB, [Q7A7X6](https://www.uniprot.org/uniprotkb/Q7A7X6/entry), catalyzes the reaction in which pyruvate is converted into formate and acetyl-CoA. Since pyruvate is involved in the biosynthesis of oxytetracycline, according to Beganovic, S., but is transformed into acetyl-CoA by a different pathway this could explain the downregulation of pflB in HP126 compared to in R7.
+sbnH_1, [Q2G1M6](https://www.uniprot.org/uniprotkb/Q2G1M6/entry), catalyzes the reaction in which by decarboxylation citryl-L-2,3-diaminopropionic acid is converted into citryl-diaminoethane. This could be a process that is deprioritized in HP126 when overproducing oxytetracycline.
+yybR_2, [P37486](https://www.uniprot.org/uniprotkb/P37486/entry), is a HTH-type transcriptional regulator. That it is more highly expressed in R7 indicates that this regulator can be involved in the downregulation of the production of oxytetracycline.
+sbnA_3, [A6QDA0](https://www.uniprot.org/uniprotkb/A6QDA0/entry), is a catalyzer of the synthesis of N-((2S)-2-amino-2-carboxyethyl)-L-glutamate and is involved in the biosynthesis of L-2,3-diaminopropionic acid which is a precursor of antibiotics. This could mean that in HP126 other antibiotics are more lowly expressed or not expressed at all while R7 produces other antibiotics as well as oxytetracycline.
+Putative short-chain type dehydrogenase, [P96825](https://www.uniprot.org/uniprotkb/P96825/entry), could be more lowly expressed in HP126 since it is not as needed and therefore takes unnecessary resources if more highly expressed.
+cdhR_6, [Q9HTH5](https://www.uniprot.org/uniprotkb/Q9HTH5/entry), Induces the transcription of the PA5384-PA5388 operon which is involved in the degradation of L-carnitine. This could indicate that L-carnitine has a role in the overproduction of oxytetracycline.
+ramC_2, [O88037](https://www.uniprot.org/uniprotkb/O88037/entry), is required for the aerial hyphae formation and it is likely involved in the processing of the precursor to SapB. This could be a deprioritized process in favour of oxytetracycline production.
+drrA_7, [P32010](https://www.uniprot.org/uniprotkb/P32010/entry), is part of the ABC transporter complex DrrAB and is responsible for the energy coupling in daunorubicin and doxorubicin resistance, where it binds ATP and GTP. This is likely an energy intense process which strongly indicates that this is additionally a deprioritized process.
+snpA, [P43163](https://www.uniprot.org/uniprotkb/P43163/entry), is milk hydrolyzing and it is more highly expressed in HP126 which indicates that it is either directly or indirectly needed to produce more oxytetracycline. 
 
 
 # **Synteny comparison**
