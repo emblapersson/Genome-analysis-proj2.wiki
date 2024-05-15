@@ -29,7 +29,7 @@ Per sequence GC-content of raw Illumina backward strand read before trimming of 
 
 Sequence length distribution of raw Illumina backward strand read before trimming of the sequence
 
-From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The spot where both of the sequence length graphs starts to increase rapidly is 292 which is why 292 then was chosen for the minlen of the Trimmomatic script. The window size of the sliding window was set to 4 and the required quality was set to 20. The required quality of leading and trailing was both set to 25. These parameters were based on what were deemed appropriate quality scores in order to improve the quality of the reads. The settings of the illuminaclip were chosen based on the documentation for Trimmomatic and the fasta file was chosen based on the library prep of the article.
+From this we can see that the quality of the forward raw read is better than the quality of the backward raw read. The quality is decent before trimming but trimming makes the quality much better which is desirable for polishing which is what the Illumina DNA reads will be used for. The end of the backward raw read has a quality that is in the red zone (a score below 20), which the trimming removes. The spot where both of the sequence length graphs start to increase rapidly is 292 which is why 292 then was chosen for the minlen of the Trimmomatic script. The window size of the sliding window was set to 4 and the required quality was set to 20. The required quality of leading and trailing was both set to 25. These parameters were based on what were deemed appropriate quality scores in order to improve the quality of the reads. The settings of the illuminaclip were chosen based on the documentation for Trimmomatic and the fasta file was chosen based on the library prep of the article.
 
 ### After trimming - Forward paired
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 53 07" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/671b4b03-d0f8-42af-8c97-1634a2e8e3f0">
@@ -63,6 +63,7 @@ Sequence length distribution of trimmed forward unpaired sequence
 Per base sequence quality of trimmed reverse paired sequence
 
 <img width="800" alt="Skärmavbild 2024-05-06 kl  14 59 35" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f35744d9-0c2c-4cd9-a42f-d8b51e5cdd9d">
+
 Per sequence GC-content of trimmed reverse paired sequence
 
 <img width="800" alt="Skärmavbild 2024-05-06 kl  15 00 14" src="https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f750624f-bc00-47a4-8bf7-358dcb88e013">
@@ -82,13 +83,13 @@ Per sequence GC-content of trimmed reverse unpaired sequence
 
 Sequence length distribution of trimmed reverse unpaired sequence
 
-From these graphs, we can see that the sequence quality has increased for both forward and backward strand, both paired and unpaired. The unpaired forward had a better per base sequence quality than the paired one. Backward has still some parts of the sequence which is of poorer quality but none are in the red zone unlike before trimming. The GC-content also improved compared to the theoretical distribution and Trimmomatic has removed all shorter sequences from the reads.
+From these graphs, we can see that the sequence quality has increased for both the forward and backward strands, both paired and unpaired. The unpaired forward had a better per base sequence quality than the paired one. The backward paired and unpaired still have some parts of the sequence which is of poorer quality but none are in the red zone (a score below 20) unlike before trimming which indicates that the trimming has been good. The GC-content also improved compared to the theoretical distribution and Trimmomatic has removed all shorter sequences from the reads.
 
 # **Assembly**
 The genome assembly was then performed with FLYE directly from the Nanopore raw DNA reads. Since the reads were Nanopore raw reads the nano-raw setting was used.
 
 # **DNA mapping & Polishing**
-After the genome assembly had been generated mapping of the DNA short reads and polishing with the short reads were performed. This was done in the same script to save time. Firstly indexing of the assembly fasta was performed with BWA, which then was followed by mapping of each of the trimmed DNA Illumina short reads to the assembly fasta. After this had been performed the output file was converted from a SAM file to a BAM file and sorted and indexed. Lastly the mapped DNA BAM file was used to polish the genome assembly with PILON.
+After the genome assembly had been generated mapping of the DNA short reads and polishing with the short reads were performed. This was done in the same script to save time. Firstly indexing of the assembly fasta was performed with BWA, which then was followed by mapping of each of the trimmed DNA Illumina short reads to the assembly fasta. After this had been performed the output file was converted from a SAM file to a BAM file and sorted and indexed. Lastly, the mapped DNA BAM file was used to polish the genome assembly with PILON.
 
 # **Assembly evaluation**
 The assembly was evaluated after the polishing. This was done with QUAST and MUMMERPLOT. 
@@ -111,7 +112,7 @@ Some of the results from QUAST were:
 | Mismatches per 100 kbp | 1.37 |
 | Indels per 100 kbp | 55.97 |
 
-SKRIV MER! This indicates that the assembly is pretty good with no large mismatches or missing parts of the genome.
+The N50 is a measure of how much of the This indicates that the assembly is pretty good with no large mismatches or missing parts of the genome.
 
 ## MUMMERPLOT
 For the mummerplot firstly nucmer was run to align the genome assembly and the reference genome. The dotplot, shown below, was then generated by plotting the genome assembly as the query file (Q) against the reference genome as the reference file (R) with mummerplot using the delta file produced by nucmer as the layout file (l). The option filter was also used to select only the best one-to-one mapping of the reference and the assembly. The result was then visualized with gnuplot.
@@ -230,7 +231,7 @@ btrK catalyses 1 step of the biosynthesis of side chain of the antibiotics amino
 
 Heatmap of the 21st to 40 most significant genes based on log2 fold change.
 
-Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." (https://www.uniprot.org/uniprotkb/Q56148/entry)
+Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." [Q56148](https://www.uniprot.org/uniprotkb/Q56148/entry)
 pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
 sbnH_1 "Catalyzes the decarboxylation of citryl-L-2,3-diaminopropionic acid to citryl-diaminoethane, the second step in staphyloferrin B biosynthesis." (https://www.uniprot.org/uniprotkb/Q2G1M6/entry)
 yybR_2 "Uncharacterized HTH-type transcriptional regulator YybR" (https://www.uniprot.org/uniprotkb/P37486/entry)
