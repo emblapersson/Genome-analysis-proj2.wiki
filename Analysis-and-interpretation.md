@@ -239,6 +239,7 @@ A lot of the genes in the heatmap are hypothetical proteins which could mean tha
 
 Heatmap of the 21st to 40 most significant genes based on log2 fold change.
 
+The most highly expressed in HP126 here is a hypothetical protein as well which could mean the same thing as previously stated that this is an unknown protein or a regulatory gene.
 Chloramphenicol 3-O phosphotransferase "Inactivates chloramphenicol by catalyzing the transfer of the gamma-phosphate of ATP to the antibiotic's C-3' hydroxyl group." [Q56148](https://www.uniprot.org/uniprotkb/Q56148/entry)
 pflB "Catalyzes the conversion of pyruvate to formate and acetyl-CoA." (https://www.uniprot.org/uniprotkb/Q7A7X6/entry)
 sbnH_1 "Catalyzes the decarboxylation of citryl-L-2,3-diaminopropionic acid to citryl-diaminoethane, the second step in staphyloferrin B biosynthesis." (https://www.uniprot.org/uniprotkb/Q2G1M6/entry)
