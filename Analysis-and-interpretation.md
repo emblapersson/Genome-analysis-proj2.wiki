@@ -216,11 +216,13 @@ PCA-plot of all the values
 
 PCA-plot of the filtered values
 
-The PCA-plots shows that 
+The PCA-plots show that there is a lot of variance between the 2 strains while there is a much smaller variance between the samples within the strains. This indicates that there should be genes that can be identified to contribute to the overproduction of antibiotics in HP126 compared to the wild type R7. After filtering the variance between the strains increased while the variance between the samples within the strains decreased, which means that there should be clearer results of genes that vary.
 
 ![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
 
 Volcano plot of the filtered values
+
+In the volcano plot we can see that there are a lot of genes that have a significant difference in log2-fold change between the strains and there are some that have a very low p-value. The ones that have the smallest p-values also seem to be the ones with the highest log2-fold changes which indicates that these genes that have the highest difference in expression also are some of the ones we are the most significantly sure of the results.
 
 ![deseq2_heatmap1_20](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/e268f059-002d-43fe-a4ba-1e563141d271)
 
@@ -254,13 +256,14 @@ snpA "Milk hydrolyzing." (https://www.uniprot.org/uniprotkb/P43163/entry)
 For the synteny comparison, an alignment between the genome assembly and the reference genome in BLASTn was produced. The genome assembly was used to produce the nucleotide blast database and the reference genome was then used as the query against the produced database.
 
 ## Artemis
-The Artemis interface program ACT was used for visualization of the synteny comparison. The fasta of the reference genome and the fasta of the assembled genome after polishing and the output file from blast were used as the input files in ACT.
+The Artemis interface program ACT was used for the visualization of the synteny comparison. The fasta of the reference genome and the fasta of the assembled genome after polishing and the output file from blast were used as the input files in ACT.
 
 ![act_results](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/f3fa3e3f-96f9-4c44-bc1a-9e1872cfbbd6)
 
 The resulting ACT visualization of the synteny comparison
 
-
 ![act_results_selected](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/e2af83fa-a730-4762-8d61-dfc3d27b9d1a)
 
 The resulting ACT visualization of the synteny comparison after selecting the major blocks of sequence comparison
+
+The ACT visualizations of the alignment shows that the genomes of HP126 and R7 have quite a few differences but is largely conserved between them (red parts). It shows that the genome of the HP126 strain has some major inversions and translocations compared to the R7 strain which can be the explanation of the overproduction of antibiotics in HP126 compared to R7. It also has some smaller inversions and translocations that might affect the gene expression but probably not to the same degree as the major ones and might not be a factor in the overproduction of antibiotics.
