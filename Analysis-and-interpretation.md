@@ -187,7 +187,7 @@ Per base sequence quality of R7 sample A forward raw Illumina read
 
 Per base sequence quality of R7 sample A backward raw Illumina read
 
-
+The quality of all reads for the RNA samples is pretty good but the backward reads for all samples except HP126 C have a higher variation however the lines still follow very high quality scores.
 
 ## BWA
 BWA was then used to map the RNA reads to the genome assembly. First by indexing the assembly and then mapping each sample to the indexed assembly. After that, all the files for the mapped samples were converted from SAM files to BAM files and sorted and indexed.  
@@ -196,7 +196,7 @@ BWA was then used to map the RNA reads to the genome assembly. First by indexing
 Read counting was then performed on the mapped reads for each sample with HTSeq, and the gff file with the sequence removed from the end was used for the features. Options indicating the reads file was a bam file, the feature type of the reads was CDS, the feature ID was ID, the mapped reads were sorted by position and the reads were from strand-specific assay, were used.
 
 # **Differential expression**
-Differential expression analysis was performed in R with the DESeq2 package. The files used for differential analysis were the resulting files from HTSeq. The results were then filtered to include only cases with a significant p-value (<0.05) and complete cases. The filtered results were then plotted into a MA-plot, a MA-plot of the results after log-fold change shrinkage, a PCA plot and a PCA plot of the results before filtering. A volcano plot of all the values that had significant log2-fold change and 2 heatmaps were produced: 1 of the 20 genes with the highest log2-fold changes and 1 of the genes with the 21st to 40th highest log2-fold changes. All these plots can be seen below.  
+Differential expression analysis was performed in R with the DESeq2 package. The files used for differential analysis were the resulting files from HTSeq. The results were then filtered to include only cases with a significant p-value (<0.05) and complete cases. The filtered results were then plotted into a MA-plot, a MA-plot of the results after log-fold change (LFC) shrinkage, a PCA plot and a PCA plot of the results before filtering. A volcano plot of all the values that had significant log2-fold change and 2 heatmaps were produced: 1 of the 20 genes with the highest log2-fold changes and 1 of the genes with the 21st to 40th highest log2-fold changes. All these plots can be seen below.  
 
 ![deseq2_ma_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/54349642-ae65-4105-9af9-5f05a28ab581)
 
@@ -206,6 +206,8 @@ MA-plot of all the filtered values
 
 MA-plot of the filtered values after LFC shrinkage; removing noise from low count genes
 
+The MA-plots shows that there are a lot of genes that are very differentially expressed in several different magnitudes of expression. There are also a lot of genes that are more lowly differentially expressed, but there are especially extremes of differentially expressed. Overall there is a variation in the differential expression in genes in all levels of magnitude of expression. The MA-plot after LFC shrinkage shows more lowly expressed genes that are differentially expressed. But for both plots there is a curvature which shows that there are few lowly expressed genes that are not very differentially expressed, this might indicate a normalization issue or that they are so lowly expressed that they are missing from most samples.
+
 ![deseq2_PCA_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/33353afc-523c-4135-88d4-fa0d94dfff22)
 
 PCA-plot of all the values
@@ -213,6 +215,8 @@ PCA-plot of all the values
 ![deseq2_pca_plot_filtered](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/ac097d61-431b-426d-bce1-df40a1782328)
 
 PCA-plot of the filtered values
+
+The PCA-plots shows that 
 
 ![deseq2_volcano_plot](https://github.com/emblapersson/Genome-analysis-proj2/assets/115622805/44e7ad4f-1c86-4081-b393-a3787eab2033)
 
