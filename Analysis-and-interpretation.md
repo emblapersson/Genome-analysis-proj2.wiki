@@ -95,7 +95,7 @@ After the genome assembly had been generated mapping of the DNA short reads and 
 The assembly was evaluated after the polishing. This was done with QUAST and MUMMERPLOT. 
 
 ## QUAST
-The evaluation in QUAST was done of the polished genome assembly with a reference genome.
+The evaluation in QUAST was done of the polished genome assembly together with a reference genome.
 
 Some of the results from QUAST were:
 | Measure | Result |
